@@ -9,4 +9,4 @@ An independent marketing analytics project analysing paid advertising performanc
 
 ## Project Status
 
-Analysis and dashboard completed. Project documentation in progress.
+Analysis and dashboard completed.
